@@ -10,8 +10,9 @@ I'm [Karissa Van Baulen](https://github.com/karissavanbaulen). I've built educat
 | --- | --- |
 | [OKRs for education](templates/okrs.md) | You need education goals that leadership reads as revenue goals |
 | [Business case](templates/business-case.md) | You want budget, tooling or headcount |
+| [Hiring task](templates/hiring-task.md) | You're hiring a Customer Education Manager and want a take-home that tests the real job |
 
-More templates are on the way: career ladders, onboarding plans, hiring tasks, 1:1s, AI support agent audits and course style guides. Watch the repo or check the [changelog](CHANGELOG.md) to see when they land.
+More templates are on the way: career ladders, onboarding plans, 1:1s, AI support agent audits and course style guides. Watch the repo or check the [changelog](CHANGELOG.md) to see when they land.
 
 Every template starts with a short "Where I used this" note, so you know what it was built for and what happened.
 
